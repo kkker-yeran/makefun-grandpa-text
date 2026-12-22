@@ -3,7 +3,7 @@
 [![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db/kkker-yeran/makefun-grandpa-text/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db)
 [![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db/kkker-yeran/makefun-grandpa-text/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db)
 
-One text that sounds like a real grandpa: soup, Sunday, and a tire-changing test. Entry text is 149/200 characters.
+One text that sounds like a real grandpa: one-finger typing, soup, Sunday, and a tire-changing test. Entry text is 168/200 characters.
 
 ## Run
 ```sh

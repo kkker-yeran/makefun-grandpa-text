@@ -2,7 +2,7 @@
 """Grandpa's Funniest One-Liner Text (max 200 chars)."""
 import argparse, os
 from pathlib import Path
-TEXT = 'Hello this is Grandpa. Your grandma made too much soup again so come Sunday. Bring that boyfriend, I need to see if he can change a tire. OK bye now.'
+TEXT = 'Hello this is Grandpa typing with one finger. Grandma made too much soup again, so come Sunday. Bring that boyfriend, I need to see if he can change a tire. OK bye now.'
 def main():
     p = argparse.ArgumentParser(description="Write the entry text.")
     p.add_argument("--output", default="/output/entry.txt")
